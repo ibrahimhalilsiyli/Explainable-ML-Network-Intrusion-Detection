@@ -1,0 +1,66 @@
+C:\Users\ukvi9\AppData\Local\Programs\Python\Python313\python.exe C:\Users\ukvi9\Desktop\ids_project\SVM_replication_7classes_seed0_FIXED.py 
+SVM — corrected 7-class replication (fixed seed 0)
+Loading: Wednesday-workingHours.pcap_ISCX.csv
+Loading: Tuesday-WorkingHours.pcap_ISCX.csv
+Loading: Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+Loading: Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+Loading: Monday-WorkingHours.pcap_ISCX.csv
+Loading: Friday-WorkingHours-Morning.pcap_ISCX.csv
+Loading: Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Loading: Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Raw rows: 2830743
+After deduplication: 2522362
+Label counts:
+  Label
+BENIGN          2096484
+Dos/Ddos         321775
+PortScan          90819
+Brute Force        9152
+Web Attack         2143
+Bot                1953
+Infiltration         36
+Feature count: 77
+Features: [' Destination Port', ' Flow Duration', ' Total Fwd Packets', ' Total Backward Packets', 'Total Length of Fwd Packets', ' Total Length of Bwd Packets', ' Fwd Packet Length Max', ' Fwd Packet Length Min', ' Fwd Packet Length Mean', ' Fwd Packet Length Std', 'Bwd Packet Length Max', ' Bwd Packet Length Min', ' Bwd Packet Length Mean', ' Bwd Packet Length Std', 'Flow Bytes/s', ' Flow Packets/s', ' Flow IAT Mean', ' Flow IAT Std', ' Flow IAT Max', ' Flow IAT Min', 'Fwd IAT Total', ' Fwd IAT Mean', ' Fwd IAT Std', ' Fwd IAT Max', ' Fwd IAT Min', 'Bwd IAT Total', ' Bwd IAT Mean', ' Bwd IAT Std', ' Bwd IAT Max', ' Bwd IAT Min', 'Fwd PSH Flags', ' Bwd PSH Flags', ' Fwd URG Flags', ' Bwd URG Flags', ' Fwd Header Length', ' Bwd Header Length', 'Fwd Packets/s', ' Bwd Packets/s', ' Min Packet Length', ' Max Packet Length', ' Packet Length Mean', ' Packet Length Std', ' Packet Length Variance', 'FIN Flag Count', ' SYN Flag Count', ' RST Flag Count', ' PSH Flag Count', ' ACK Flag Count', ' URG Flag Count', ' CWE Flag Count', ' ECE Flag Count', ' Down/Up Ratio', ' Average Packet Size', ' Avg Fwd Segment Size', ' Avg Bwd Segment Size', 'Fwd Avg Bytes/Bulk', ' Fwd Avg Packets/Bulk', ' Fwd Avg Bulk Rate', ' Bwd Avg Bytes/Bulk', ' Bwd Avg Packets/Bulk', 'Bwd Avg Bulk Rate', 'Subflow Fwd Packets', ' Subflow Fwd Bytes', ' Subflow Bwd Packets', ' Subflow Bwd Bytes', 'Init_Win_bytes_forward', ' Init_Win_bytes_backward', ' act_data_pkt_fwd', ' min_seg_size_forward', 'Active Mean', ' Active Std', ' Active Max', ' Active Min', 'Idle Mean', ' Idle Std', ' Idle Max', ' Idle Min']
+Train rows: 1767043 Test rows: 755319
+Training SVM...
+Fitted classes: ['BENIGN', 'PortScan', 'Dos/Ddos', 'Brute Force', 'Web Attack', 'Bot', 'Infiltration']
+Training time (minutes): 0.495
+Predicting...
+Prediction time (minutes): 0.027
+
+--- STANDARD METRICS ---
+Accuracy: 0.8309734032905303
+Precision macro: 0.11871048618436146
+Recall macro: 0.14285714285714285
+F1 macro: 0.1296692633230184
+Balanced accuracy: 0.14285714285714285
+
+Classification report:
+              precision    recall  f1-score   support
+
+      BENIGN       0.83      1.00      0.91    627650
+    PortScan       0.00      0.00      0.00     27170
+    Dos/Ddos       0.00      0.00      0.00     96423
+ Brute Force       0.00      0.00      0.00      2828
+  Web Attack       0.00      0.00      0.00       636
+         Bot       0.00      0.00      0.00       597
+Infiltration       0.00      0.00      0.00        15
+
+    accuracy                           0.83    755319
+   macro avg       0.12      0.14      0.13    755319
+weighted avg       0.69      0.83      0.75    755319
+
+
+Confusion matrix (rows=true, columns=predicted):
+              BENIGN  PortScan  Dos/Ddos  Brute Force  Web Attack  Bot  Infiltration
+BENIGN        627650         0         0            0           0    0             0
+PortScan       27170         0         0            0           0    0             0
+Dos/Ddos       96423         0         0            0           0    0             0
+Brute Force     2828         0         0            0           0    0             0
+Web Attack       636         0         0            0           0    0             0
+Bot              597         0         0            0           0    0             0
+Infiltration      15         0         0            0           0    0             0
+
+Finished successfully.
+
+Process finished with exit code 0

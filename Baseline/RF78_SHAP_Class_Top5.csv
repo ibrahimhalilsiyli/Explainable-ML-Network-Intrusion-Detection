@@ -1,0 +1,6 @@
+Rank,BENIGN,PortScan,Dos/Ddos,Brute Force,Web Attack,Bot,Infiltration
+1, Bwd Packet Length Std, PSH Flag Count, Bwd Packet Length Std, Destination Port, Flow IAT Max, Bwd Packet Length Mean, Avg Bwd Segment Size
+2, Destination Port, Packet Length Std, Destination Port, Fwd Packet Length Max, Destination Port, Avg Bwd Segment Size,Bwd Packet Length Max
+3, Packet Length Std, Average Packet Size, Avg Bwd Segment Size, Average Packet Size,Fwd IAT Total, Fwd Packet Length Max, Bwd Packet Length Mean
+4, Average Packet Size, Fwd Packet Length Mean, Packet Length Std, Fwd Packet Length Mean, Average Packet Size, PSH Flag Count,Fwd IAT Total
+5, Avg Bwd Segment Size, Packet Length Mean, Average Packet Size, Avg Fwd Segment Size, Packet Length Std, Max Packet Length, Active Min

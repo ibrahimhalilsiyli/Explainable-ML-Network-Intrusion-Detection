@@ -1,0 +1,114 @@
+C:\Users\ukvi9\AppData\Local\Programs\Python\Python313\python.exe C:\Users\ukvi9\Desktop\ids_project\RF_replication_15features.py 
+---------------------------------------------------------------------------------
+Initializing RF program
+---------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------
+Importing Libraries
+---------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------
+Defining Metric Equations
+---------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------
+Defining features of interest
+---------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------
+Loading Databases
+---------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------
+Normalizing database
+---------------------------------------------------------------------------------
+
+Classes after grouping: ['BENIGN', 'Bot', 'Brute Force', 'Dos/Ddos', 'Infiltration', 'PortScan', 'Web Attack']
+---------------------------------------------------------------------------------
+Counting labels
+---------------------------------------------------------------------------------
+
+Counter({'BENIGN': 2273097, 'Dos/Ddos': 380699, 'PortScan': 158930, 'Brute Force': 13835, 'Web Attack': 2180, 'Bot': 1966, 'Infiltration': 36})
+after removing duplicates: Counter({'BENIGN': 2096472, 'Dos/Ddos': 321775, 'PortScan': 90819, 'Brute Force': 9152, 'Web Attack': 2143, 'Bot': 1953, 'Infiltration': 36})
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Separating Training and Testing db
+---------------------------------------------------------------------------------
+
+Feature count: 15
+Selected features: [' Destination Port', ' Flow Duration', ' Total Fwd Packets', ' Total Backward Packets', 'Total Length of Fwd Packets', ' Total Length of Bwd Packets', ' Fwd Packet Length Max', ' Fwd Packet Length Min', ' Fwd Packet Length Mean', ' Fwd Packet Length Std', 'Bwd Packet Length Max', ' Bwd Packet Length Min', ' Bwd Packet Length Mean', ' Bwd Packet Length Std', 'Flow Bytes/s']
+Train rows: 1767036 Test rows: 755314
+---------------------------------------------------------------------------------
+Separating features and labels
+---------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Defining the RF model
+---------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Training the model
+---------------------------------------------------------------------------------
+
+ELAPSE TIME MODEL:  1.0313042481740315 min
+------------------------------------------------------------------------------
+ELAPSE TIME PREDICTION:  0.03109030326207479 min
+---------------------------------------------------------------------------------
+Generating Confusion Matrix
+---------------------------------------------------------------------------------
+
+              BENIGN  PortScan  Dos/Ddos  ...  Web Attack  Bot  Infiltration
+BENIGN        627560       298       141  ...           0    0             0
+PortScan         179     26783        17  ...           0    0             0
+Dos/Ddos        2263         0     94057  ...           0    0             0
+Brute Force       98         0         0  ...           0    0             0
+Web Attack       605         0         1  ...           6    0             0
+Bot              386         0         0  ...           0  206             0
+Infiltration      15         0         0  ...           0    0             5
+
+[7 rows x 7 columns]
+---------------------------------------------------------------------------------
+Accuracy total:  0.998485776398009
+Precision total:  0.9947002173930313
+Recall total:  0.9947002173930313
+F1 total:  0.9947002173930313
+BACC total:  0.9969084601459349
+MCC total:  0.9938169202918697
+AUC_ROC total:  0.9981727341388081
+Accuracy:  BENIGN  -  0.9947240485414013
+Accuracy:  PortScan  -  0.99934596737251
+Accuracy:  Dos/Ddos  -  0.9967933865915367
+Accuracy:  Brute Force  -  0.9998702526366517
+Accuracy:  Web Attack  -  0.9991976846715406
+Accuracy:  Bot  -  0.9994889542627304
+Accuracy:  Infiltration  -  0.9999801407096915
+---------------------------------------------------------------------------------
+
+===== STANDARD SCIKIT-LEARN METRICS =====
+C:\Users\ukvi9\Desktop\ids_project\RF_replication_15features.py:320: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  Acc = ACC(TP[i],TN[i], FP[i], FN[i])
+Accuracy: 0.9947002173930313
+Macro F1: 0.6989757285248717
+Balanced Accuracy: 0.648745435890859
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      BENIGN       0.99      1.00      1.00    627999
+         Bot       1.00      0.35      0.52       592
+ Brute Force       1.00      0.96      0.98      2792
+    Dos/Ddos       1.00      0.98      0.99     96320
+Infiltration       1.00      0.25      0.40        20
+    PortScan       0.99      0.99      0.99     26979
+  Web Attack       1.00      0.01      0.02       612
+
+    accuracy                           0.99    755314
+   macro avg       1.00      0.65      0.70    755314
+weighted avg       0.99      0.99      0.99    755314
+
+RF evaluation completed. SHAP analysis is reserved for a separate run.
+
+Process finished with exit code 0

@@ -1,0 +1,50 @@
+C:\Users\ukvi9\AppData\Local\Programs\Python\Python313\python.exe C:\Users\ukvi9\Desktop\ids_project\MLP_7class_corrected.py 
+Loading: Wednesday-workingHours.pcap_ISCX.csv
+Loading: Tuesday-WorkingHours.pcap_ISCX.csv
+Loading: Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+Loading: Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+Loading: Monday-WorkingHours.pcap_ISCX.csv
+Loading: Friday-WorkingHours-Morning.pcap_ISCX.csv
+Loading: Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Loading: Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Raw rows: 2830743
+Numeric features: 77
+Classes: ['BENIGN', 'PortScan', 'Dos/Ddos', 'Brute Force', 'Web Attack', 'Bot', 'Infiltration']
+Train: 1982558 Test: 848185
+Train class counts: {'BENIGN': 1592268, 'Dos/Ddos': 266511, 'PortScan': 111115, 'Brute Force': 9726, 'Web Attack': 1527, 'Bot': 1385, 'Infiltration': 26}
+Training MLP...
+Training minutes: 6.13
+
+STANDARD METRICS
+Accuracy: 0.9858155944752619
+Macro F1: 0.6456401469230748
+Balanced accuracy: 0.6262443062634915
+
+Classification report:
+              precision    recall  f1-score   support
+
+      BENIGN       1.00      0.99      0.99    680829
+    PortScan       0.89      0.96      0.92     47815
+    Dos/Ddos       0.97      1.00      0.99    114188
+ Brute Force       0.91      0.99      0.95      4109
+  Web Attack       0.97      0.05      0.10       653
+         Bot       0.98      0.40      0.57       581
+Infiltration       0.00      0.00      0.00        10
+
+    accuracy                           0.99    848185
+   macro avg       0.82      0.63      0.65    848185
+weighted avg       0.99      0.99      0.99    848185
+
+Confusion matrix (rows=actual, columns=predicted):
+              BENIGN  PortScan  Dos/Ddos  Brute Force  Web Attack  Bot  Infiltration
+BENIGN        672113      5400      3094          217           1    4             0
+PortScan        2034     45767        13            1           0    0             0
+Dos/Ddos          88         0    113945          155           0    0             0
+Brute Force       34         0        13         4062           0    0             0
+Web Attack       585         1        11           21          35    0             0
+Bot              349         0         0            0           0  232             0
+Infiltration      10         0         0            0           0    0             0
+
+Completed. SHAP/ROC-AUC intentionally skipped.
+
+Process finished with exit code 0
