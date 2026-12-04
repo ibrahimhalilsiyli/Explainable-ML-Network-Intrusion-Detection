@@ -1,0 +1,16 @@
+Feature
+Destination Port
+Init_Win_bytes_backward
+Average Packet Size
+Fwd Packet Length Max
+Packet Length Mean
+Subflow Fwd Bytes
+Flow Duration
+Total Length of Fwd Packets
+Bwd Packet Length Std
+Bwd Packet Length Mean
+Avg Bwd Segment Size
+Init_Win_bytes_forward
+Fwd Packet Length Mean
+Max Packet Length
+Bwd Packet Length Max

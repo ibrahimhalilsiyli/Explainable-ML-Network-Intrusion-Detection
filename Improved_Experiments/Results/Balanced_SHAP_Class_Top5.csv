@@ -1,0 +1,6 @@
+Rank,BENIGN,PortScan,DoS/DDoS,Brute Force,Web Attack,Bot,Infiltration
+1,Destination Port,Subflow Fwd Bytes,Bwd Packet Length Mean,Destination Port,Init_Win_bytes_backward,Destination Port,Total Length of Fwd Packets
+2,Init_Win_bytes_forward,Total Length of Fwd Packets,Bwd Packet Length Max,Subflow Bwd Packets,Max Packet Length,Init_Win_bytes_backward,Subflow Fwd Bytes
+3,Init_Win_bytes_backward,Packet Length Mean,Packet Length Variance,Total Backward Packets,Packet Length Mean,Total Length of Fwd Packets,Destination Port
+4,Avg Bwd Segment Size,Fwd Packet Length Max,Destination Port,Total Length of Fwd Packets,Average Packet Size,Packet Length Mean,Fwd Packet Length Max
+5,Bwd Packet Length Mean,Fwd Packet Length Mean,Bwd Packet Length Std,Subflow Fwd Bytes,Destination Port,Subflow Fwd Bytes,Flow Duration

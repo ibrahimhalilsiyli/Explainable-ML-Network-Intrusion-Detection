@@ -1,0 +1,8 @@
+Feature 1,Feature 2,Correlation,Exact Match (%),Approximate Match (%),Mean Absolute Difference
+Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,100.0,100.0,0.0
+Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,100.0,100.0,0.0
+Total Length of Fwd Packets,Subflow Fwd Bytes,0.9999993581450088,99.99996033002247,99.99996033002247,0.011766908732869511
+Total Length of Bwd Packets,Subflow Bwd Bytes,0.9999998601363418,99.99420818328164,99.99420818328164,5.453069623190752
+Total Fwd Packets,Subflow Fwd Packets,1.0,100.0,100.0,0.0
+Total Backward Packets,Subflow Bwd Packets,0.9999999999999998,100.0,100.0,0.0
+Packet Length Std squared,Packet Length Variance,0.999999283908219,23.151716242237576,99.25305399321961,158.67268619596817

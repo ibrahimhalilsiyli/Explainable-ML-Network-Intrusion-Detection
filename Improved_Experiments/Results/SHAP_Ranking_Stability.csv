@@ -1,0 +1,20 @@
+Feature,Top15_Count,Mean_Rank
+Destination Port,5,1.0
+Init_Win_bytes_backward,5,2.8
+Average Packet Size,5,4.8
+Subflow Fwd Bytes,5,4.8
+Packet Length Mean,5,5.4
+Total Length of Fwd Packets,5,6.2
+Fwd Packet Length Max,5,7.4
+Max Packet Length,5,10.0
+Avg Bwd Segment Size,5,10.6
+Init_Win_bytes_forward,5,12.4
+Fwd Packet Length Mean,4,8.0
+Bwd Packet Length Mean,4,10.0
+Flow Duration,4,11.25
+Bwd Packet Length Std,4,11.75
+Packet Length Std,3,14.0
+Avg Fwd Segment Size,2,9.0
+Bwd Packet Length Max,2,14.5
+Subflow Bwd Packets,1,7.0
+Total Backward Packets,1,13.0
